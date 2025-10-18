@@ -1,0 +1,256 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0 auto;
+}
+
+header{
+    height: 600px;
+    background-image:url(images/bokeh_car_lights_bg.jpg);
+    background-repeat: no-repeat; /* Diz que a imagem não pode repitir */
+    background-size: cover; /* Faz a imagem cobrir o fundo todo */
+    color: white;
+}
+
+
+header span{
+    float: left; /* Transforme o item de maneira flutuante */
+    font-size: 25px;
+    padding: 25px 25px;
+    
+}
+
+header ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 5px;
+    padding-right:50px;
+    padding-top: 20px;
+    font-size: 20px;
+    list-style-type: none;
+}
+
+header ul li{
+    transform 0.3s;
+    padding: 10px 30px;
+}
+header ul li:hover { /*Quando passar o cursor em cima */
+    background-color: aliceblue;
+    color: black;
+    border-radius: 25px;
+    cursor: pointer; 
+   
+
+}
+
+.conteudo-do-centro{
+    margin: 0 auto;
+    text-align: center;
+}
+
+.conteudo-do-centro h1{
+    padding-top: 90px;
+    font-size: 40px;
+}
+
+.conteudo-do-centro p{
+    padding-top: 20px;
+    padding-bottom: 50px;
+    font-size: 20px;
+}
+
+.botao{
+    background-color: rgb(187, 224, 238);
+    font-size: 20px;
+    border-radius: 30px;
+    padding: 15px 40px;
+}
+
+.botao:hover{
+    cursor: pointer;
+    background-color: darkgrey; 
+}
+
+/* Sessão 1 */
+.sessao-1{
+    background-color: #F2F2F2;
+    height: 400px;
+    text-align: center;
+    padding: 40px 50px;
+    margin: 0 auto;
+    border-bottom: 1px solid #E6E6E6;
+}
+.sessao-1 h2{
+    padding-bottom: 10px;
+    font-size: 30px;
+}
+.sessao-1 p{
+    padding-bottom: 10px;
+}
+
+
+.sessao-1 ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: center; /* centro horizontal */
+    align-items: center;
+    padding-bottom: 50px;
+    
+}
+.sessao-1 ul li{
+    background-color: white ;
+    padding: 10px;
+    margin-right: 15px;
+    margin-top: 20px;
+    height: 200px;
+    border: 1px solid #E6E6E6;
+}
+
+.sessao-1 ul li i{
+    color: white;
+    border-radius: 40px;
+    font-size: 20px;
+    background-color: rgb(0, 119, 255);
+    padding: 20px;
+}
+
+.sessao-1 ul li h6{
+    padding-top: 10px;
+    font-size: 15px;
+}
+
+.sessao-1 ul li p{
+    padding-top: 15px;
+}  
+
+/* Sessão 2 */
+.sessao-2{
+    text-align: center;
+    height: 500px;
+    padding-right: 100px;
+    padding-left:100px;
+}
+
+.sessao-2 h2{
+    padding: 15px 0;
+    font-size: 30px;
+}
+
+.sessao-2 div p{
+    padding-bottom: 20px;
+   
+}
+
+
+.perfil ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: center; /* centro horizontal */
+    align-items: center;
+    padding-top: 30px;
+     border-top: 1px solid #E6E6E6;
+    border-bottom: 1px solid #E6E6E6;
+    
+}
+.perfil ul li{
+    display: flex;
+    align-items: center;
+    padding-right: 80px;
+    margin-bottom: 20px;
+   
+}
+
+.perfil img{
+    border-radius: 50px;
+    width: 80px; /* Largura da imagem */
+    height: auto; /* Mantém a proporção */
+}
+
+.sessao-2 span p{
+   padding-bottom: 50px;
+   padding-top: 30px;
+   width: 500px;
+   text-align: center;
+   margin: 0 auto;
+}
+
+.sessao-2 .botao{
+   font-size: 20px;
+}
+
+
+/*Footer*/
+
+footer{
+    background-color: #373B44;
+    padding: 30px 0;
+    color: white;
+}
+
+
+footer p{
+   color: #C5C8CC;
+}
+
+.informativos
+{
+    display: flex;
+     list-style-type: none;
+     gap: 10px;
+     padding: 5px 100px;
+     border-bottom: 1px solid white;
+}
+
+.informativos h4{
+    padding-bottom: 10px;
+    font-size: 20px;
+}
+
+footer ul li{
+    width: 200px;
+    margin: 0 auto;
+}
+
+.final {
+  background-color: #373B44; 
+  display: flex;
+  justify-content: space-between; 
+  padding: 20px 60px;
+  color: #C5C8CC; 
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+}
+
+.creditos p {
+  margin: 2px 0; 
+}
+
+
+.redes-sociais ul {
+  list-style: none;
+  display: flex;
+  gap: 0px; 
+  margin: 0;
+  padding: 0;
+}
+
+.redes-sociais li a img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%; 
+  transition: transform 0.3s ease;
+}
+
+.redes-sociais li a img:hover {
+  transform: scale(1.1); 
+}
+
+.creditos{
+    display: flex;
+    font-size: 11px;
+}
